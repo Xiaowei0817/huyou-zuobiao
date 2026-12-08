@@ -1,0 +1,30 @@
+内置 ImageGen · 出游画像系列
+
+Use case: illustration-story. Create a production ANIMATION SPRITE SHEET for one original contemporary Shanghai university student travel archetype. EXACTLY FOUR frames, on a precisely aligned 2x2 grid inside ONE SQUARE image. White #FFFFFF background all the way across, with no markings whatsoever, no ground shadow. Each quarter contains one FULL-BODY copy of exactly the SAME character, same drawing, same scale, center, camera angle, standing baseline, face, hair, colors and accessories. Wide safe whitespace around each figure including all props, do not cross cell edges. Chronological frames TL, TR, BL, BR, four progressively different poses for a clear animation gesture, with the same feet placement when appropriate. No captions, no letters, no borders, no numbers, no arrows, no explanatory diagrams. Editorial personality archetype illustration for university students: angular cut-paper geometry, sophisticated flat vector color blocks in navy ink, warm ivory and the persona's saturated signature colors, limited angular planes of shadow, faceted expressive faces with small clean eyes and nose, long limbs, 5-head-tall proportions, three-quarter view, clean silhouette, sharp outfit folds. An original character, not a replica of an existing personality mascot. Pure white surround, readable profile at small size. Keep overall body and primary prop coherent in all four frames; make the main gesture clearly visible.
+
+出行省时派
+A focused young East Asian woman with a sleek low ponytail, teal cropped commuter jacket, dark indigo straight trousers and a small metro-card sleeve. Theme: quick direct transit and arriving early. She checks her wristwatch then raises her transit card to tap a single small fixed teal metro validator at her right. Pose sequence: looking briefly at left wrist, right hand brings card forward, card at reader, reader light mint and hand softly withdrawing. Keep validator in exactly the same location.
+
+即兴出发家
+An exuberant brown-skinned Chinese college student with short tousled dark curls, tangerine bomber jacket over cream tee, cropped dark trousers and a small blue daypack. Walking out on a spontaneous same-day trip. Consistent single backpack: grasps a shoulder strap with one hand, swings it a little upwards, lifts a heel, and springs lightly into a jaunty ready-to-go pose with the free arm forward. Four clear anticipatory motion poses, body anchored, no vehicles or scenery.
+
+慢游留步客
+A thoughtful young East Asian woman with short black bob, burgundy overshirt, warm ochre skirt and flat shoes, standing beside one small fixed plinth carrying an interesting ivory abstract ceramic vessel. Her sketchbook open in her left hand. She chooses to linger: looking closely at the object, then gradually bends her head and moves her right pencil hand across the page, unhurried observational sketching. The plinth stays still. Keep sketchbook clear and physically plausible.
+
+远景收集员
+A curious East Asian university student with a cobalt blue windbreaker, tan cargo trousers, navy bucket hat, one pair of mustard binoculars on a neck strap. Loves far horizons. Four frames steadily raise binoculars from chest level to eyes, lean a little forward, then slowly turn gaze a little to the right to scan. Fixed feet and body position. No camera shutter, no landmarks, the binoculars clearly visible.
+
+树荫寻静客
+A relaxed young East Asian man with round glasses, sage-green cardigan, cream shirt and dark pants, seated sideways on the same small low wood park bench beneath ONE small stylized overhanging leafy bough at the upper left of each quadrant. Drinking tea in a quiet shady corner. Spine relaxed: both hands cup a small mug, gradually lift the mug to lips, then lower it slightly, soft content expression. Keep seated scale and position stable, bench and branch must fit fully within each cell.
+
+自在漫步者
+An easygoing young East Asian woman with curly cropped hair, a long airy turquoise open overshirt, pale tee, muted lavender wide-legged pants and low-top sneakers. No itinerary and no hurry; her specific joy is a clear unobstructed walking rhythm. Side three-quarter profile, relaxed hands walking confidently. Four keyframes of an actual in-place walk cycle, alternating legs, opposite arms swinging, heel strike, passing pose, opposite heel strike, passing pose. Feet remain on a consistent floor, hips in center.
+
+城市打卡客
+A fashion-conscious Chinese college guy with side-part hair in a raspberry-pink jacket, charcoal trousers and light sneakers; he visits a trendy landmark in person. Show a very small fixed stylized Shanghai tower silhouette on an architectural pedestal as a prop to his side, same in every frame. He turns toward it, raises his smartphone vertically to frame it, and presses the shutter with a small flash sparkle, lowers a little to check the photo. Phone is distinctive and in the same hand.
+
+多面体验派
+A creative Chinese university student with twin buns, violet utility jumpsuit and a sunflower-yellow tote, holding an open fold-out travel planner. On the planner are three color-coded simple pictograms only: a terracotta museum column, a green leaf, a blue river wave. The story is giving equal attention to multiple kinds of experiences. Keeping book open, their free index finger moves in deliberate steps across the three different pictograms, then opens palm to consider all. Keep all pictograms relatively large and in the same positions. No readable lettering.
+
+随缘旅行者
+A mellow Chinese university student with loose dark wavy hair, mustard yellow bucket hat, cream relaxed overshirt and petrol-blue loose trousers, hands casual; one small permanent forked signpost with two blank arrow boards beside them. Content with either route. Head turns to glance at one sign, then the other, then a small raised-palm shoulder shrug and easy half-smile. Feet stay planted and sign stays fixed. Clear relaxed body language, no phone, no compass, no text.

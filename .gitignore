@@ -1,0 +1,8 @@
+.runtime/
+__pycache__/
+.venv/
+.streamlit/secrets.toml
+runtime/
+*.zip
+*.sqlite3*
+.env
